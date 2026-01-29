@@ -4,25 +4,45 @@ Purpose:
 - Practice data visualization on sales dataset
 - Analyse trends through bar charts, line plots, and categorical plots
 
+---
+
 ## 🧠 Key Skills Demonstrated
 - Pandas data manipulation
 - Matplotlib figure formatting
 - Seaborn styling
 
+---
+
 ## Screenshots of plots
 
 # Line chart
-![alt text](image.png)
+<p align="center">
+  <img src="images/image.png" width="600">
+</p>
 
 # Bar chart
-![alt text](image-1.png)
+<p align="center">
+  <img src="images/image-1.png" width="600">
+</p>
 
 # Pie chart
-![alt text](image-2.png)
+<p align="center">
+  <img src="images/image-2.png" width="600">
+</p>
 
 # Histogram chart
-![alt text](image-3.png)
+<p align="center">
+  <img src="images/image-3.png" width="600">
+</p>
 
 # Scatter plot
-![alt text](image-4.png)
+<p align="center">
+  <img src="images/image-4.png" width="600">
+</p>
+
+---
+
+## 👤 Author
+**Sitaram Dalvi**  
+AI / ML Enthusiast | Project Management Professional  
 
